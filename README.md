@@ -1,8 +1,8 @@
 # SIA WP Blog – WordPress Theme
 
-A fast, lightweight, ads-ready, and SEO-optimized WordPress theme with a clean and premium design.
+## A fast, lightweight, ads-ready, and SEO-optimized WordPress theme with a clean and premium design.
 
-**SIA Blog** is a modern WordPress blog theme designed for bloggers, content creators, and publishers who want a beautiful, responsive, and performance-focused website.
+**SIA WP Blog** is a modern WordPress blog theme designed for bloggers, content creators, and publishers who want a beautiful, responsive, and performance-focused website.
 
 It features a clean layout, flexible customization options, dark mode support, multiple widget areas, and advertising-friendly placements.
 
