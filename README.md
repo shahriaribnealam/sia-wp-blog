@@ -6,7 +6,7 @@
 
 It features a clean layout, flexible customization options, dark mode support, multiple widget areas, and advertising-friendly placements.
 
-## Homepage Demo
+## 🚀 Homepage Demo
 
 ![SIA Blog Homepage](screenshot.png)
 
