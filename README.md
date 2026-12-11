@@ -6,8 +6,6 @@
 
 It features a clean layout, flexible customization options, dark mode support, multiple widget areas, and advertising-friendly placements.
 
-This theme is a WordPress port of the original [Blogger design](https://blog.shahriaribnealam.dev/).
-
 ---
 
 ## ✨ Features
