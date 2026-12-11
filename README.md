@@ -12,6 +12,13 @@ It features a clean layout, flexible customization options, dark mode support, m
 
 ---
 
+## 👨‍💻 Author
+
+**Shahriar Ibne Alam**
+
+- **Website:** https://www.shahriaribnealam.dev
+- **GitHub:** https://github.com/shahriaribnealam
+
 ## ✨ Features
 
 - 🚀 **Fast & Lightweight** – Optimized for speed and performance.
